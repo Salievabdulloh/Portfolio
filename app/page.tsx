@@ -150,6 +150,38 @@ export default function Home() {
           </div>
         </div>
       </section>
+      <section className="bg-[#D3D3D3] gap-5 flex items-center flex-col px-20 py-7 relative">
+        <button className="border-6 cursor-pointer px-15 font-bold text-2xl py-5">
+          A B O U T &nbsp;&nbsp; M E
+        </button>
+        <h3>
+          Nulla in velit a metus rhoncus tempus. Nulla congue nulla vel sem
+          varius finibus. Sed ornare sit amet lorem <br /> sed viverra. In vel
+          urna quis libero viverra facilisis ut ac est.
+        </h3>
+        <Image src={Sep} alt="This is seperator lines" />
+        <div className="flex mt-[] items-center flex-col gap-[30px]">
+          <input
+            type="text"
+            className="border-l-3 w-[400px] border-b-3 border-black px-4 py-3"
+            placeholder="ENTER YOUR NAME"
+          />
+          <input
+            type="text"
+            className="border-l-3 w-[400px] border-b-3 border-black px-4 py-3"
+            placeholder="ENTER YOUR EMAIL"
+          />
+          <input
+            type="text"
+            className="border-l-3 w-[400px] border-b-3 border-black px-4 py-3"
+            placeholder="PHONE NUMBER"
+          />
+          <textarea
+            placeholder="Enter your message"
+            className="border-l-3 w-[400px] border-b-3 border-black px-4 py-3"
+          ></textarea>
+        </div>
+      </section>
     </div>
   );
 }
