@@ -150,7 +150,7 @@ export default function Home() {
           </div>
         </div>
       </section>
-      <section className="bg-[#D3D3D3] gap-5 flex items-center flex-col px-20 py-7 relative">
+      <section className="bg-[#D3D3D3] gap-5 text-center flex items-center flex-col px-20 py-7 relative">
         <button className="border-6 cursor-pointer px-15 font-bold text-2xl py-5">
           A B O U T &nbsp;&nbsp; M E
         </button>
@@ -160,26 +160,32 @@ export default function Home() {
           urna quis libero viverra facilisis ut ac est.
         </h3>
         <Image src={Sep} alt="This is seperator lines" />
-        <div className="flex mt-[] items-center flex-col gap-[30px]">
+        <div className="flex mt-25 items-center flex-col gap-[30px]">
           <input
             type="text"
-            className="border-l-3 w-[400px] border-b-3 border-black px-4 py-3"
+            className="border-l-3 w-120 border-b-3 border-black px-4 py-3"
             placeholder="ENTER YOUR NAME"
           />
           <input
             type="text"
-            className="border-l-3 w-[400px] border-b-3 border-black px-4 py-3"
+            className="border-l-3 w-120 border-b-3 border-black px-4 py-3"
             placeholder="ENTER YOUR EMAIL"
           />
           <input
             type="text"
-            className="border-l-3 w-[400px] border-b-3 border-black px-4 py-3"
+            className="border-l-3 w-120 border-b-3 border-black px-4 py-3"
             placeholder="PHONE NUMBER"
           />
           <textarea
             placeholder="Enter your message"
-            className="border-l-3 w-[400px] border-b-3 border-black px-4 py-3"
+            className="border-l-3 w-120 border-b-3 border-black px-4 pb-25 p-3"
           ></textarea>
+          <button
+            type="submit"
+            className="border-3 border-x-black cursor-pointer border-y-transparent px-10 py-3 transition-colors duration-300 ease-in-out hover:border-y-black"
+          >
+            Submit
+          </button>
         </div>
       </section>
     </div>
