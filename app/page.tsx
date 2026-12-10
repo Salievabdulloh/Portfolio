@@ -14,11 +14,16 @@ import Html from "/public/html.svg";
 import Css from "/public/css.svg";
 import tailwind from "/public/tailwind.svg";
 import Sass from "/public/sass.svg";
-import nodeJs from "/public/nodeJs.svg";
+import nodeJs from "/public/nodeJs.png";
 import Js from "/public/js.svg";
 import React from "/public/react.svg";
 import GitHub from "/public/git.svg";
 import Figma from "/public/figma.svg";
+import Ts from "/public/ts.png";
+import PostgreSQL from "/public/postgreSQL.png";
+import English from "/public/english.svg";
+import Russian from "/public/russian.png";
+import C from "/public/c++.svg";
 
 export default function Home() {
   return (
@@ -142,10 +147,131 @@ export default function Home() {
               S K I L L S
             </button>
           </div>
-          <div className="">
-            <h2 className="font-bold">USING NOW:</h2>
-            <div className="grid-cols-4">
-              <Image src={Html} alt="this is html logo" />
+          <div className="mt-10">
+            <h2 className="font-bold text-[23px]">USING NOW:</h2>
+            <div className="grid-cols-4 my-5 grid gap-4">
+              <div className="flex items-center flex-col gap-4">
+                <Image
+                  className="w-25 h-25"
+                  src={Html}
+                  alt="this is html logo"
+                />
+                <h3>HTML</h3>
+              </div>
+              <div className="flex items-center flex-col gap-4">
+                <Image className="w-25 h-25" src={Css} alt="this is css logo" />
+                <h3>CSS</h3>
+              </div>
+              <div className="flex items-center flex-col gap-4">
+                <Image
+                  className="w-25 h-25"
+                  src={Sass}
+                  alt="this is sass logo"
+                />
+                <h3>SASS</h3>
+              </div>
+              <div className="flex items-center flex-col gap-4">
+                <Image className="w-25 h-25" src={Js} alt="this is Js logo" />
+                <h3>JAVASCRIPT</h3>
+              </div>
+              <div className="flex items-center flex-col gap-4">
+                <Image
+                  className="w-25 h-25"
+                  src={Ts}
+                  alt="this is typescript logo"
+                />
+                <h3>TYPESCRIPT</h3>
+              </div>
+              <div className="flex items-center flex-col gap-4">
+                <Image
+                  className="w-25 h-25"
+                  src={React}
+                  alt="this is React logo"
+                />
+                <h3>REACT</h3>
+              </div>
+              <div className="flex items-center flex-col gap-4">
+                <Image
+                  className="w-25 h-25"
+                  src={GitHub}
+                  alt="this is Git logo"
+                />
+                <h3>GIT</h3>
+              </div>
+              <div className="flex items-center flex-col gap-4">
+                <Image
+                  className="w-25 h-25"
+                  src={Figma}
+                  alt="this is Figma logo"
+                />
+                <h3>FIGMA</h3>
+              </div>
+            </div>
+            <h2 className="font-bold mt-10 text-[23px]">LEARNING:</h2>
+            <div className="grid-cols-4 my-5 grid gap-4">
+              <div className="flex items-center flex-col gap-4">
+                <Image
+                  className="w-25 h-25"
+                  src={nodeJs}
+                  alt="this is node Js logo"
+                />
+                <h3>Node js</h3>
+              </div>
+              <div className="flex items-center flex-col gap-4">
+                <Image className="w-25 h-25" src={Css} alt="this is css logo" />
+                <h3>CSS</h3>
+              </div>
+              <div className="flex items-center flex-col gap-4">
+                <Image
+                  className="w-25 h-25"
+                  src={Sass}
+                  alt="this is sass logo"
+                />
+                <h3>SASS</h3>
+              </div>
+              <div className="flex items-center flex-col gap-4">
+                <Image
+                  className="w-25 h-25"
+                  src={PostgreSQL}
+                  alt="this is Js postgreSQL"
+                />
+                <h3>PostgreSQL</h3>
+              </div>
+            </div>
+            <h2 className="font-bold mt-10 text-[23px]">OTHER SKILLS:</h2>
+            <div className="grid-cols-4 my-5 grid gap-4">
+              <div className="flex items-center flex-col gap-4">
+                <Image
+                  className="w-25 h-25"
+                  src={English}
+                  alt="this is English language logo"
+                />
+                <h3>English</h3>
+              </div>
+              <div className="flex items-center flex-col gap-4">
+                <Image
+                  className="w-25 h-25"
+                  src={Russian}
+                  alt="this is Russian language logo"
+                />
+                <h3>Russian</h3>
+              </div>
+              <div className="flex items-center flex-col gap-4">
+                <Image
+                  className="w-25 h-25"
+                  src={Sass}
+                  alt="this is sass logo"
+                />
+                <h3>SASS</h3>
+              </div>
+              <div className="flex items-center flex-col gap-4">
+                <Image
+                  className="w-25 h-25"
+                  src={C}
+                  alt="this is C++ language"
+                />
+                <h3>C++</h3>
+              </div>
             </div>
           </div>
         </div>
