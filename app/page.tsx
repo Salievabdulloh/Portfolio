@@ -271,6 +271,9 @@ export default function Home() {
                   alt="this is C++ language"
                 />
                 <h3>C++</h3>
+
+
+
               </div>
             </div>
           </div>
@@ -317,3 +320,5 @@ export default function Home() {
     </div>
   );
 }
+
+
