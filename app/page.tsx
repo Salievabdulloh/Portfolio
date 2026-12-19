@@ -1,6 +1,5 @@
+"use client";
 import Image from "next/image";
-import Link from "next/link";
-import Logo from "/public/logo.png";
 import Me from "/public/jo.png";
 import At from "/public/at.png";
 import Git from "/public/git.png";
@@ -24,8 +23,11 @@ import PostgreSQL from "/public/postgreSQL.png";
 import English from "/public/english.svg";
 import Russian from "/public/russian.png";
 import C from "/public/c++.svg";
+import { useState } from "react";
 
 export default function Home() {
+  const [stats, setStats] = useState(false);
+  let text = ["All", "CODED", "DESIGNED"];
   return (
     <div>
       <section className="flex items-center">
@@ -96,35 +98,23 @@ export default function Home() {
             <Image src={Sep} alt="This is seperator lines" />
           </div>
         </div>
-        <div className="z-10 my-10 items-center flex-col px-20 py-7">
-          <div className="flex items-center gap-10">
-            <div>
-              <div className="flex items-center">
-                <Image src={Design} alt="this is an image of a pens" />
-                <h2 className="text-[18px] font-bold">D E S I G N</h2>
-              </div>
-              <h3 className="text-center md:w-120">
-                I can design the site based on your needs and suggestions. I can
-                also design the site from scratch and consult you during the
-                job.
-              </h3>
-            </div>
-            <div>
-              <div className="flex items-center">
-                <Image src={Tool} alt="this is an image of a pens" />
-                <h2 className="text-[18px] font-bold">D E S I G N</h2>
-              </div>
-              <h3 className="text-center md:w-120">
-                I can design the site based on your needs and suggestions. I can
-                also design the site from scratch and consult you during the
-                job.
-              </h3>
-            </div>
-          </div>
-          <div className="my-10">
+      </section>
+      <section className="bg-[#D3D3D3] flex items-center flex-col px-20 py-7">
+        <div className="flex items-center gap-10">
+          <div>
             <div className="flex items-center">
-              <Image src={Maintance} alt="this is an image of a pens" />
-              <h2 className="text-[18px] font-bold">M A I N T A N C E</h2>
+              <Image src={Design} alt="this is an image of a pens" />
+              <h2 className="text-[18px] font-bold">D E S I G N</h2>
+            </div>
+            <h3 className="text-center md:w-120">
+              I can design the site based on your needs and suggestions. I can
+              also design the site from scratch and consult you during the job.
+            </h3>
+          </div>
+          <div>
+            <div className="flex items-center">
+              <Image src={Tool} alt="this is an image of a pens" />
+              <h2 className="text-[18px] font-bold">D E S I G N</h2>
             </div>
             <h3 className="text-center md:w-120">
               I can design the site based on your needs and suggestions. I can
@@ -132,151 +122,34 @@ export default function Home() {
             </h3>
           </div>
         </div>
-        <div className="">
-          <div className="flex items-center flex-col gap-10">
-            <button className="border-6 cursor-pointer px-15 font-bold text-2xl py-5">
-              A B O U T &nbsp;&nbsp; M E
-            </button>
-            <h3 className="text-center">
-              Nulla in velit a metus rhoncus tempus. Nulla congue nulla vel sem
-              varius finibus. Sed ornare sit amet lorem <br /> sed viverra. In
-              vel urna quis libero viverra facilisis ut ac est.
-            </h3>
-            <Image src={Sep} alt="This is seperator lines" />
-            <button className="border-6 mt-10 cursor-pointer px-15 font-bold text-2xl py-5">
-              S K I L L S
-            </button>
+        <div className="my-10">
+          <div className="flex items-center">
+            <Image src={Maintance} alt="this is an image of a pens" />
+            <h2 className="text-[18px] font-bold">M A I N T A N C E</h2>
           </div>
-          <div className="mt-10">
-            <h2 className="font-bold text-[23px]">USING NOW:</h2>
-            <div className="grid-cols-4 my-5 grid gap-4">
-              <div className="flex items-center flex-col gap-4">
-                <Image
-                  className="w-25 h-25"
-                  src={Html}
-                  alt="this is html logo"
-                />
-                <h3>HTML</h3>
-              </div>
-              <div className="flex items-center flex-col gap-4">
-                <Image className="w-25 h-25" src={Css} alt="this is css logo" />
-                <h3>CSS</h3>
-              </div>
-              <div className="flex items-center flex-col gap-4">
-                <Image
-                  className="w-25 h-25"
-                  src={Sass}
-                  alt="this is sass logo"
-                />
-                <h3>SASS</h3>
-              </div>
-              <div className="flex items-center flex-col gap-4">
-                <Image className="w-25 h-25" src={Js} alt="this is Js logo" />
-                <h3>JAVASCRIPT</h3>
-              </div>
-              <div className="flex items-center flex-col gap-4">
-                <Image
-                  className="w-25 h-25"
-                  src={Ts}
-                  alt="this is typescript logo"
-                />
-                <h3>TYPESCRIPT</h3>
-              </div>
-              <div className="flex items-center flex-col gap-4">
-                <Image
-                  className="w-25 h-25"
-                  src={React}
-                  alt="this is React logo"
-                />
-                <h3>REACT</h3>
-              </div>
-              <div className="flex items-center flex-col gap-4">
-                <Image
-                  className="w-25 h-25"
-                  src={GitHub}
-                  alt="this is Git logo"
-                />
-                <h3>GIT</h3>
-              </div>
-              <div className="flex items-center flex-col gap-4">
-                <Image
-                  className="w-25 h-25"
-                  src={Figma}
-                  alt="this is Figma logo"
-                />
-                <h3>FIGMA</h3>
-              </div>
+          <h3 className="text-center md:w-120">
+            I can design the site based on your needs and suggestions. I can
+            also design the site from scratch and consult you during the job.
+          </h3>
+        </div>
+      </section>
+      <section className="">
+        <div className="bg-[url('/mountains.png')] bg-cover flex items-center justify-center bg-center h-64">
+          <button className="border-6 cursor-pointer px-15 font-bold text-2xl py-5">
+            P O R T F O L I O
+          </button>
+        </div>
+      </section>
+      <section>
+        <div className="flex bg-[#1A1A1A] pb-10 text-white items-center justify-center">
+          {text.map((e) => (
+            <div
+              onClick={() => setStats(!stats)}
+              className={`border-b-2 px-20 py-4 ${stats ? "border-white" : "border-[#aaa]"} font-semibold`}
+            >
+              {e}
             </div>
-            <h2 className="font-bold mt-10 text-[23px]">LEARNING:</h2>
-            <div className="grid-cols-4 my-5 grid gap-4">
-              <div className="flex items-center flex-col gap-4">
-                <Image
-                  className="w-25 h-25"
-                  src={nodeJs}
-                  alt="this is node Js logo"
-                />
-                <h3>Node js</h3>
-              </div>
-              <div className="flex items-center flex-col gap-4">
-                <Image className="w-25 h-25" src={Css} alt="this is css logo" />
-                <h3>CSS</h3>
-              </div>
-              <div className="flex items-center flex-col gap-4">
-                <Image
-                  className="w-25 h-25"
-                  src={Sass}
-                  alt="this is sass logo"
-                />
-                <h3>SASS</h3>
-              </div>
-              <div className="flex items-center flex-col gap-4">
-                <Image
-                  className="w-25 h-25"
-                  src={PostgreSQL}
-                  alt="this is Js postgreSQL"
-                />
-                <h3>PostgreSQL</h3>
-              </div>
-            </div>
-            <h2 className="font-bold mt-10 text-[23px]">OTHER SKILLS:</h2>
-            <div className="grid-cols-4 my-5 grid gap-4">
-              <div className="flex items-center flex-col gap-4">
-                <Image
-                  className="w-25 h-25"
-                  src={English}
-                  alt="this is English language logo"
-                />
-                <h3>English</h3>
-              </div>
-              <div className="flex items-center flex-col gap-4">
-                <Image
-                  className="w-25 h-25"
-                  src={Russian}
-                  alt="this is Russian language logo"
-                />
-                <h3>Russian</h3>
-              </div>
-              <div className="flex items-center flex-col gap-4">
-                <Image
-                  className="w-25 h-25"
-                  src={Sass}
-                  alt="this is sass logo"
-                />
-                <h3>SASS</h3>
-              </div>
-              <div className="flex items-center flex-col gap-4">
-                <Image
-                  className="w-25 h-25"
-                  src={C}
-                  alt="this is C++ language"
-                />
-                <h3>C++</h3>
-
-
-
-              </div>
-            </div>
-          </div>
+          ))}
         </div>
       </section>
       <section className="bg-[#D3D3D3] gap-5 text-center flex items-center flex-col px-20 py-7 relative">
@@ -320,5 +193,3 @@ export default function Home() {
     </div>
   );
 }
-
-
