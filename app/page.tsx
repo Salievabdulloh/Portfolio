@@ -26,8 +26,7 @@ import C from "/public/c++.svg";
 import { useState } from "react";
 
 export default function Home() {
-  const [stats, setStats] = useState(false);
-  let text = ["All", "CODED", "DESIGNED"];
+  
   return (
     <div>
       <section className="flex items-center">
@@ -142,14 +141,7 @@ export default function Home() {
       </section>
       <section>
         <div className="flex bg-[#1A1A1A] pb-10 text-white items-center justify-center">
-          {text.map((e) => (
-            <div
-              onClick={() => setStats(!stats)}
-              className={`border-b-2 px-20 py-4 ${stats ? "border-white" : "border-[#aaa]"} font-semibold`}
-            >
-              {e}
-            </div>
-          ))}
+          {/* {text.map((e) => (e.id))} */}
         </div>
       </section>
       <section className="bg-[#D3D3D3] gap-5 text-center flex items-center flex-col px-20 py-7 relative">
@@ -192,4 +184,5 @@ export default function Home() {
       </section>
     </div>
   );
+
 }
